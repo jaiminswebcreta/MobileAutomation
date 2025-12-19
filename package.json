@@ -1,0 +1,22 @@
+{
+  "name": "mobileautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "appium": "^3.1.2",
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5",
+    "webdriverio": "^9.21.0"
+  },
+  "devDependencies": {
+    "appium-uiautomator2-driver": "^6.7.3"
+  }
+}
